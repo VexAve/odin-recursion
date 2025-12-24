@@ -29,7 +29,7 @@ const mergeSort = arr => {
     if (arr.length <= 1) {
         return arr;
     } else {
-        const mid = arr.length / 2;
+        const mid = Math.floor(arr.length / 2);
         return merge(mergeSort(arr.slice(0, mid)), mergeSort(arr.slice(mid, arr.length)));
     }
 };
